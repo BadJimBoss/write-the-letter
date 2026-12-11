@@ -4,6 +4,7 @@ Write the short letter to /output/entry.txt. The letter is 544
 characters, within the 700-character cap: name the feeling, one
 honest lesson, leave the friend steadier.
 Revised after a local run confirmed entry.txt matches the letter exactly.
+Second revision in the repository session, same letter, for the transcript gate.
 """
 
 import os
